@@ -13,7 +13,7 @@ export function EasterEgg() {
         aria-label="A tiny botanical studio friend"
         onClick={() => setOpen((v) => !v)}
       >
-        <img src="public\jayada-portrait.jpg" alt="" />
+        <img src="\public\jayada-portrait.jpg" alt="" />
       </button>
       <AnimatePresence>
         {open && (
