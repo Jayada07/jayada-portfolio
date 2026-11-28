@@ -1,0 +1,10 @@
+{
+  "description": "Prepares an imported project for deployment by bootstrapping setup and verifying production and preview configurations.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
